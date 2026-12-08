@@ -124,7 +124,7 @@ def analytic(p, L, R):
 def stage(p, k, a, limit):
     X, R = pairs[p, k]
     L = X * (S // U)
-    require(0 < R < U and S < L < (sum(a) + a[-1] + 3) * S)
+    require(0 < p * R < U and S < L < (sum(a) + a[-1] + 3) * S)
     width, cost, J = analytic(p, L, R)
     # Cache the terms of m * margin that depend only on m in this stage.
     cache = {}
