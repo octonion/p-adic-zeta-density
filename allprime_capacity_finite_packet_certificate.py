@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Outward-rounded certificate for positive-genus finite-packet bounds.
 
-This script certifies consequences of the exact modular capacity-pair theorem
-for X_0(p).  It uses only integer fixed-point interval arithmetic for pi and
+This checks numerical inequalities only. The large-prime window is open.  It uses only integer fixed-point interval arithmetic for pi and
 logarithms, exact integer/rational operations, and the elementary bound
 
   C_p(1/m) <= (2*pi^2/p) H_{floor((m-1)/p)}.
@@ -79,18 +78,17 @@ class I:
         return self * self
 
     def lower_decimal(self, places: int = 15) -> str:
-        sign = "-" if self.lo < 0 else ""
-        a = abs(self.lo)
-        q, r = divmod(a, SCALE)
-        frac = str(r).rjust(DIGITS, "0")[:places]
-        return f"{sign}{q}.{frac}"
+        return self._decimal(self.lo, places, floor_div)
 
     def upper_decimal(self, places: int = 15) -> str:
-        sign = "-" if self.hi < 0 else ""
-        a = abs(self.hi)
-        q, r = divmod(a, SCALE)
-        frac = str(r).rjust(DIGITS, "0")[:places]
-        return f"{sign}{q}.{frac}"
+        return self._decimal(self.hi, places, ceil_div)
+
+    @staticmethod
+    def _decimal(endpoint, places, divide):
+        assert 0 < places <= DIGITS
+        scaled = divide(endpoint, 10 ** (DIGITS - places))
+        whole, frac = divmod(abs(scaled), 10**places)
+        return f"{'-' if scaled < 0 else ''}{whole}.{frac:0{places}d}"
 
 
 def atan_unit_fraction(q: int, even_last: int) -> I:
@@ -220,6 +218,7 @@ def certify_packet_bound(p: int, d: int, k: int, Smax: int):
     worst = None
     for x in range(xmin, Smax + 1, 2):
         m0 = x + k * k
+        assert m0 > max(p, d) and (capacity_width(p) - PI.mul_int(2).div_int(m0)).lo > 0
         rhs = analytic_lower(p, m0)
         lhs = arithmetic_upper(d, k, x)
         margin = rhs - lhs
@@ -295,15 +294,17 @@ def main():
         if not cert["ok"]:
             raise SystemExit(f"FAILED p={p}, S=2401, k={k}: margin {cert['margin'].lower_decimal(20)}")
         prev = certify_packet_bound(p,d,k-1,2401)
+        assert prev["margin"].lo <= 0
         N=(S1000-1)//2
         assert k1000 == N-999
         cert2=certify_packet_bound(p,d,k1000,S1000)
         if not cert2["ok"]:
             raise SystemExit(f"FAILED p={p}, cutoff={S1000}, k={k1000}: margin {cert2['margin'].lower_decimal(20)}")
-        # Verify minimality of the stated 1000 cutoff for this sufficient test.
+        # Check the immediate predecessor only. This does not prove optimality.
         if S1000>2001:
             Nprev=N-1; Sprev=S1000-2; kprev=Nprev-999
             cert2prev=certify_packet_bound(p,d,kprev,Sprev)
+            assert cert2prev["margin"].lo <= 0
         else:
             cert2prev=None
         cap=k-1; irr=1200-cap
