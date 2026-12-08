@@ -18,7 +18,7 @@
  linkcolor=blue!55!black,
  citecolor=blue!55!black,
  urlcolor=blue!55!black,
- pdftitle={Multiweight arithmetic holonomy and density-one irrationality of p-adic zeta values},
+ pdftitle={Incomplete argument - Multiweight arithmetic holonomy and density-one irrationality of p-adic zeta values},
  pdfauthor={Christopher D. Long}
 }
 
@@ -90,130 +90,47 @@
 \title{Multiweight arithmetic holonomy and\\
 density-one irrationality of $p$-adic zeta values}
 \author{Christopher D. Long}
-\date{All-prime dependency-audited exact-capacity revision --- 26 August 2026}
+\date{Incomplete argument --- joint audit of 8 December 2026}
+\makeatletter
+\def\ps@review{\def\@oddhead{\hfil\small\itshape Research draft --- scalar prime window unproved\hfil}
+\let\@evenhead\@oddhead\def\@oddfoot{\hfil\thepage\hfil}\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{review}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-For each genus-zero prime
-\[
- \mathcal P_0=\{2,3,5,7,13\}
-\]
-and each finite set $\mathcal S$ of distinct odd integers at least $3$, we
-combine the Eisenstein--Eichler extensions attached to the values
-$\zeta_p(s)$, $s\in\mathcal S$, using one common homogenizing coordinate.
-Under the joint rationality hypothesis the resulting rank-$m$ horizontal
-leaf, where $m=1+\sum_{s\in\mathcal S}s$, has full functional rank.  The
-blockwise genuine-source Hasse kernels and a common torsor-valued Cartier
-argument give the Hasse-improved multiweight type
-\[
- \tau^{\mathrm H}_{p,\mathcal S}(\xi)
- =\frac{2}{m^2}\left[
- \xi\sum_{s\in\mathcal S}s^2
- -\left(\sum_{s\in\mathcal S}(s-1)\right)J_p(\xi)
- +(\max\mathcal S)I^m_\xi(\xi)
- \right].
-\]
-A thickness-sensitive Fitting refinement replaces the rectangular pole bound
-by a denominator polygon.  The certified finite conclusions are unchanged:
-among the first $1200$ positive odd arguments, at least
-\[
-1194,\quad1191,\quad1185,\quad1180,\quad1061
-\]
-of the values $\zeta_p(s)$ are irrational for
-$p=2,3,5,7,13$, respectively.
-
-We then develop an intrinsic-curve version that no longer assumes
-$X_0(p)\simeq\mathbf P^1$.  On the fixed coarse modular curve, after
-removing the finite elliptic locus, a finite-map restriction-of-scalars
-argument gives a Shidlovsky zero estimate and exact
-$q\mapsto q^\ell$ divided Frobenius gives a general-curve $q$-jet Cartier
-window.  A normalization-robust slopes argument applies finite-order
-capacitary estimates only after contraction to a scalar section.  It yields
-\[
- \tau^{\mathrm{curve}}_{p,\mathcal S}(\xi)
- \ge \Lambda_p^\circ-\frac{C_p}{m},
-\]
-where $\Lambda_p^\circ>0$ comes from the strict capacitary gain of a
-$p$-adic annular collar and $C_p$ is independent of the packet.
-
-We also construct the canonical exact metric.  Its finite components are the
-Bost--Chambert-Loir capacitary $\Q$-model metrics, while its Archimedean
-components are the Bost--Charles direct-image Green functions of the chosen
-continuation maps.  After clearing the finitely many rational exponents, the
-capacitary tangent line is the normal line of a pseudoconcave formal-analytic
-surface.  The Chen--Moriwaki determinant Hilbert--Samuel theorem and a
-uniform finite-order Green--Jensen estimate then give the exact source formula
-and the target-normal cancellation
-\[
- \widehatdeg M_D=\frac m2\Energy_\alpha D^2+o(D^2),
- \qquad
- \tau^{\mathrm{curve}}_{p,\mathcal S}(\xi)
- \ge \LambdaAH_\alpha-\frac{\Energy_\alpha}{m}.
-\]
-The stronger exact theorem is not needed for the normalization-robust
-qualitative proof.  We then compute the maximal modular capacity pair exactly
-at every prime.  For $0<Y<1/p$,
-\[
- (\Lambda_p(Y),\Energy_p(Y))=
- \left(\frac{12\log p}{p-1}-2\pi Y,
-       \frac{12\log p}{p-1}-2\pi Y+C_p(Y)\right).
-\]
-For $p\ge5$ the finite contribution is the effective resistance of the
-supersingular reduction graph, evaluated by the Eichler--Deuring mass formula;
-$p=2,3$ are treated directly with their integral Hauptmodul lemniscates.  If
-$d_p$ is the degree of the finite map used in the general-curve zero estimate,
-then
-\[
- R_p(X):=\#\{3\le s\le X:\ s\text{ odd and }\zeta_p(s)\in\mathbf Q\}
- \le\left(\frac{e\,d_p(p-1)}{12\log p}+o_p(1)\right)(\log X)^2.
-\]
-Thus the irrational values have natural density one with an explicit leading
-constant at every fixed prime.  A fixed-point finite-packet certificate gives,
-among the first $1200$ odd arguments, at least
-\[
- 1010,974,963,823,786,775,743,605,594
-\]
-irrational values for $p=11,17,19,23,29,31,37,41,43$, respectively.
+We study simultaneous arithmetic holonomy bounds for packets of
+Kubota--Leopoldt values. \textbf{Both proposed large-prime windows
+remain unproved.} This affects the genus-zero argument and the intrinsic
+curve argument, including the qualitative version. The finite counts and
+density-one statements below are targets. The interval calculations
+certify numerical inequalities under the proposed bounds.
 \end{abstract}
 
 \medskip
-\noindent\textbf{Audit status.}
-The genus-zero part isolates the same published interfaces as the underlying
-single-weight arithmetic-holonomy construction: Calegari's Eisenstein family,
-Buzzard continuation, Katz's Hasse invariant, the de Rham frame torsor of
-Graham--Pilloni--Rodrigues Jacinto, and the Bost--Charles/CDT slopes and
-prime-window estimates.  The all-prime extension uses Bost--Chambert-Loir
-capacitary metrics and four internal bridges: coarse-moduli descent and
-finite-map Shidlovsky restriction of scalars, intrinsic $q$-jet Cartier
-strictness, scalar finite-order capacitary jet bounds with a fixed-twist
-source comparison, and strict positivity of the distinguished $p$-adic
-capacitary gain.  The compatibility of these bounds with the hybrid
-finite-prime lattices is proved explicitly.
+\noindent\textbf{How to read this revision.}
+The following sections preserve the proposed derivation for review.
+All claims relying on the windows are conditional on establishing them
+and the remaining geometric and analytic inputs. The audit locates a
+break in the argument. It makes no assertion against the target statements
+or results proved by other methods.
 
-The exact normalization is proved separately in
-\cref{thm:curve-Bost-exact,app:exact-normalization}.  The audit distinguishes
-two assertions that had previously been conflated.  Bost--Chambert-Loir
-provides one adelic Arakelov $\Q$-divisor inducing all finite capacitary
-metrics; after denominator clearing, its metrized tangent line is realizable
-as the normal line of a pseudoconcave Bost--Charles formal-analytic surface.
-We do not assert that the entire finite vertical divisor is literally a
-Bost--Charles direct image, nor that matching the normal line automatically
-produces a Bost--Charles meromorphic map to the modular curve.  Instead, the
-exact source and jet formulas are proved directly on the modular curve for the
-canonical mixed capacitary/direct-image divisor, using the Chen--Moriwaki
-determinant Hilbert--Samuel theorem and a place-by-place finite-order
-Green--Jensen estimate.  The exact modular capacity pair is computed for every prime in
-\cref{thm:allprime-capacity-pair}.  Its maximal-domain passage uses the
-rational skeleton exhaustion of \cref{lem:maximal-capacity-exhaustion};
-Bost--Chambert-Loir Proposition~5.6 is used only to realize each fixed inner
-domain as a rational lemniscate, not as a continuity theorem.  Supersingular
-residue fields are split by normalized unramified base change.  Consequently
-the all-prime density coefficient is explicit in terms of the finite-map
-degree $d_p$.  The positive-genus finite-packet claims use the certified upper
-bound $2g_p\ge d_p$ and are independently fixed-point certified.  Independent
-specialist review remains appropriate before publication.
+\medskip
+\noindent\textbf{Where the argument stops.}
+In \cref{prop:multi-Cartier,prop:q-jet-Cartier} the pivot is a scalar
+after evaluating the moving frame. Its lower coefficients vanish there.
+The block estimates require vanishing before evaluation, or an independent
+order bound for the contracted scalar coefficients. Neither implication
+has been established. For instance take $\ell=7$, $D=2$, $C=0$,
+$\Gamma=(u-1)z$ and $z=t^7$. With $u$ free the order is $7$.
+At the integral unit $u=1+t^4$ it is $11$, outside the proposed block
+$[7,9]$. This tests the inference alone, not the existence of a modular
+pivot of that form. In lower pole grades one must also control carries
+when summing separately digitized products. See the accompanying audit
+for details and the scope of the numerical checks.
+
 \tableofcontents
 
 \section{Introduction and main results}\label{sec:intro}
@@ -271,7 +188,7 @@ and
  +\frac{\positivepart{m-(K_m(\xi)+1)\xi}^2}{2(K_m(\xi)+1)}.
 \end{equation}
 
-\begin{theorem}[Hasse-improved multiweight arithmetic holonomy]
+\begin{theorem}[Conditional: Hasse-improved multiweight arithmetic holonomy]
 \label{thm:multiweight}
 Fix $p\in\{2,3,5,7,13\}$ and a finite set $\mathcal S$ as above.  Assume
 \[
@@ -317,7 +234,7 @@ and define the capped window
  I^{m,\rho}_\xi(\xi)=\int_\xi^m\min\{w_m(x),\rho\}\,\dd x.
 \end{equation}
 
-\begin{theorem}[Thickness-sensitive denominator polygon]
+\begin{theorem}[Conditional: Thickness-sensitive denominator polygon]
 \label{thm:polygon}
 Under the hypotheses of \cref{thm:multiweight}, joint rationality also forces
 \begin{equation}\label{eq:poly-holonomy}
@@ -351,7 +268,7 @@ In particular, $\tau^{\mathrm{poly}}_{p,\mathcal S}(\xi)
 The counting statements are certified from \cref{thm:multiweight}, not from
 the refinement.
 
-\begin{theorem}[Explicit simultaneous irrationality bounds]
+\begin{theorem}[Conditional: Explicit simultaneous irrationality bounds]
 \label{thm:counts}
 Among the $1200$ values
 \[
@@ -373,11 +290,11 @@ $13$&$139$&$1061$&$s\le2279$\\
 \end{center}
 The cutoff in the last column means that at least $1000$ of the positive odd
 values with argument at most that cutoff are irrational.  The first four rows
-are certified by the branch-and-bound program; the $p=13$ row follows from
+use numerical inequalities checked by the branch-and-bound program. The $p=13$ row follows from
 the elementary uniform estimate in \cref{prop:p13-finite}.
 \end{theorem}
 
-\begin{theorem}[Certified positive-genus finite-packet bounds]
+\begin{theorem}[Conditional: positive-genus finite-packet bounds]
 \label{thm:positive-genus-counts}
 For the positive-genus prime levels $p\le43$, the following bounds hold among
 \[
@@ -415,7 +332,7 @@ For every prime $p$, put
  R_p(X)=\#\{3\le s\le X:\ s\text{ odd and }\zeta_p(s)\in\Q\}.
 \end{equation}
 
-\begin{theorem}[Quantitative genus-zero density one]\label{thm:density-genus-zero}
+\begin{theorem}[Conditional: Quantitative genus-zero density one]\label{thm:density-genus-zero}
 For $p\in\{2,3,5,7,13\}$, one has
 \begin{equation}\label{eq:density-genus-zero}
  \boxed{
@@ -431,7 +348,7 @@ and the irrational values have natural density one among the positive odd
 arguments.
 \end{theorem}
 
-\begin{theorem}[Explicit density-one irrationality at every fixed prime]
+\begin{theorem}[Conditional: Explicit density-one irrationality at every fixed prime]
 \label{thm:density-all-primes}
 Let $d_p$ be the degree of the finite map in
 \cref{thm:finite-map-zero}; one may take $d_p=1$ when $g_p=0$ and
@@ -459,7 +376,7 @@ arguments.  At genus zero, $d_p=1$ and the leading coefficient agrees with
 The induction begins with the following individual theorem, which is also a
 special case of the single-weight machinery developed below.
 
-\begin{theorem}[Base individual values]\label{thm:individual}
+\begin{theorem}[Conditional: Base individual values]\label{thm:individual}
 The following values are irrational:
 \[
  \zeta_2(s)\quad(s=3,5,\ldots,29),
@@ -1119,9 +1036,9 @@ expression, Taylor expansion gives
  \frac{\overline\Delta_\ell(f)^t}{t!}
  \left.\partial_z^t\Gamma_{b+t}(f,z)\right|_{z=f^\ell}.}
 \end{equation}
-All factorials are units after excluding the finite set $\ell\le s_*$.
+This formula groups terms of fixed formal weight. Identifying that sum with an actual lower pole grade requires a separate carry argument. All factorials are units after excluding the finite set $\ell\le s_*$.
 
-\begin{proposition}[Multiweight torsor Cartier strictness]
+\begin{proposition}[Open step: Multiweight torsor Cartier strictness]
 \label{prop:multi-Cartier}
 If $v_\ell(c_n)<0$ and $a=-v_\ell(c_n)$, then
 \[
@@ -1141,11 +1058,12 @@ Consequently
 \end{equation}
 \end{proposition}
 
-\begin{proof}
+\par\medskip\noindent\textit{Attempted proof.}
+
 After truncation, the only negative powers of $\ell$ are the explicit
 $\ell^{-e}$ with $e\le s_*$, so $a\le s_*$.  Every coefficient below the
-pivot order vanishes.  Taking pole-grade symbols gives
-$\Pi_b\in f^{n+C}A[[f]]$.  Descending induction on $b$, using
+pivot order vanishes after evaluation. We would need to deduce
+$\Pi_b\in f^{n+C}A[[f]]$.  Given this missing implication and control of carries, descending induction on $b$, using
 \cref{lem:no-backflow} in \eqref{eq:pole-symbol}, proves
 \[
  \Gamma_b(f,f^\ell)\in f^{n+C}A[[f]],
@@ -1162,7 +1080,8 @@ $\Gamma_a(f,f^\ell)$ is nonzero.  Some contributing monomial has
 \]
 Set $j=j'-C$.  Then $\ell r=n-j$ lies in the displayed interval.  Since
 $a\le s_*$, \eqref{eq:rect-local} follows.
-\end{proof}
+\par\noindent\textbf{Status.} The scalar order transfer above remains open.
+
 
 \begin{proposition}[Rectangular large-prime cost]\label{prop:rect-large}
 The total positive denominator penalty at primes $\ell>N^\sharp$ satisfies
@@ -1305,7 +1224,7 @@ $mD+O(1)$ pivot orders are distinct and nonnegative,
 which proves \eqref{eq:fixed-heights}.
 \end{proof}
 
-\begin{proof}[Proof of \cref{thm:multiweight}]
+\begin{proof}[Conditional derivation of \cref{thm:multiweight}]
 By \cref{prop:small-cost,prop:rect-large,lem:fixed-bundle}, the multiweight
 Hasse lattice satisfies
 \[
@@ -1324,7 +1243,7 @@ second.  Rearranging yields \eqref{eq:multiweight-holonomy} with
 \eqref{eq:tau-rect}.
 \end{proof}
 
-\begin{proof}[Proof of \cref{thm:polygon}]
+\begin{proof}[Conditional derivation of \cref{thm:polygon}]
 Replace \cref{prop:rect-large} by \cref{prop:capped-window}.  The small-prime
 lattice and every other Bost term are unchanged.  The same rearrangement gives
 \eqref{eq:tau-poly}.
@@ -1536,10 +1455,9 @@ constraints allow, which is exactly the reverse-greedy configuration.
 \end{proof}
 
 The certificate evaluates \eqref{eq:margin} for every aggregate state with a
-fixed rational pair $(\xi,Y)$ at each stage.  All algebraic quantities are
-exact.  The values $\pi$ and $\log p$, square roots, inverse trigonometric
-functions, and collision sums are enclosed by outward-rounded fixed-point
-intervals.  No binary floating point is used.
+fixed rational pair $(\xi,Y)$ at each stage. Arb ball arithmetic
+encloses the analytic quantities. Integer arithmetic rounds the costs
+up and the gains down at scale $10^{22}$.
 
 The resulting rational-index lower bounds are:
 \begin{align*}
@@ -1549,7 +1467,7 @@ The resulting rational-index lower bounds are:
  p=7:\quad&5,9,15,25,39,57,81,111,153,205,271,355,459,589,749,945,\\
  &\hspace{17mm}1185,1477,1829,2255,>2401.
 \end{align*}
-Here the $j$th displayed finite number is a certified lower bound for
+Here the $j$th displayed finite number is a conditional lower bound for
 $r_{p,j}$.
 
 \begin{table}[ht]
@@ -1569,7 +1487,7 @@ $p$&aggregate states&smallest stage margin&rational cap&irrational count&$1000$ 
 \end{tabular}
 \end{table}
 
-\begin{proposition}[A uniform finite bound at $p=13$]\label{prop:p13-finite}
+\begin{proposition}[Conditional finite bound at $p=13$]\label{prop:p13-finite}
 Among
 \[
  \zeta_{13}(3),\zeta_{13}(5),\ldots,\zeta_{13}(2401),
@@ -1635,7 +1553,7 @@ $2279$, where $s_*$ is smaller; that prefix contains $1139$ odd arguments, so
 at least $1139-139=1000$ are irrational.
 \end{proof}
 
-\begin{proof}[Proof of \cref{thm:counts}]
+\begin{proof}[Conditional derivation of \cref{thm:counts}]
 The displayed rational-index bounds show that, up to $2401$, there can be at
 most $6,9,15,20$ rational values for $p=2,3,5,7$, respectively.  Subtracting
 from $1200$ gives the first four certified rows of \cref{tab:counts}.  For the
@@ -1648,7 +1566,7 @@ each of the five displayed cases.
 
 \subsection{Certificate files and manifests}\label{sec:certificate-files}
 
-The base individual margins in \cref{tab:individual} are reproduced by
+The files for the base cases are in the companion repository \path{octonion/p-adic-zeta-irrationality}. The base individual margins in \cref{tab:individual} are reproduced by
 \path{hybrid_rational_interval_certificate.py}; its stored output and manifest
 are \path{hybrid_rational_interval_certificate_output.txt} and
 \path{hybrid_rational_interval_certificate_sha256.txt}.  The manifest records
@@ -1659,29 +1577,26 @@ are \path{hybrid_rational_interval_certificate_output.txt} and
   hybrid_rational_interval_certificate_output.txt
 \end{verbatim}
 
-The multiweight program
-\path{multiweight_all_primes_interval_certificate.py} checks
-$23{,}111{,}513$ aggregate states.  Its stored output is
-\path{multiweight_all_primes_interval_certificate_output.txt}.  The manifest
-\path{multiweight_all_primes_interval_certificate_sha256.txt} records
+The August multiweight verifier and its output were unavailable.
+The independent reconstruction \path{packet_recheck.py} uses a new
+list of rational witnesses and checks all $23{,}111{,}513$ aggregate states,
+the four strict thresholds and the separate $p=13$ endpoint estimates.
+Its manifest \path{packet_recheck_sha256.txt} records
 \begin{verbatim}
-4f9cfbfe9691447fb352a000b360029bdef46f4f66dea7fa4a45f414f247c1f0
-  multiweight_all_primes_interval_certificate.py
-46b3325cd5a9e6e81b7dfa565361d845e1480aa8f7c3251727b81ca4b583e89b
-  multiweight_all_primes_interval_certificate_output.txt
+4e938ed383065e4211cc5c5358dc9893b9936524562d2f61fcc82375f79c7000
+  packet_recheck.py
+164fab7e651648e182f16e7c03cbc7edddaa5fd8fc615d9f87c3c49a48ab8207
+  packet_recheck_output.txt
 \end{verbatim}
 
-
-The positive-genus exact-capacity bounds in
-\cref{thm:positive-genus-counts} are checked by
-\path{allprime_capacity_finite_packet_certificate.py}.  The script uses
-outward-rounded integer fixed-point intervals only; its stored output is
-\path{allprime_capacity_finite_packet_certificate_output.txt}.  The manifest
+The positive-genus inequalities are checked separately. The updated
+verifier rounds both displayed endpoints outwards, including negative
+diagnostics. The current manifest
 \path{allprime_capacity_finite_packet_certificate_sha256.txt} records
 \begin{verbatim}
-52e404ad0ea803526a0f682cb0f9e8049ff34d29f32bbd1c590925d421c1168f
+6e2329eb334f90744d0550221a9b05b5ca1fc9d2ddaf825017bd9b6c8ac9b5b0
   allprime_capacity_finite_packet_certificate.py
-3e2a4104ab71582b5ed1873805c2ccdd9f2d867d54a9669fda1a43be6574f75b
+df20e6f6bab518d50709efbb6829e91c66ca9e4585844f1c8f4930e66c941418
   allprime_capacity_finite_packet_certificate_output.txt
 \end{verbatim}
 
@@ -1695,7 +1610,7 @@ We now prove \cref{thm:density-genus-zero}.  Only the rectangular multiweight th
 is needed; in particular, neither the Hasse subtraction nor the Fitting
 polygon is load-bearing.
 
-\begin{proof}[Proof of \cref{thm:density-genus-zero}]
+\begin{proof}[Conditional derivation of \cref{thm:density-genus-zero}]
 Fix $\beta>1$.  For integers $j\ge1$, let $\mathcal S_j$ be the set of
 rational odd arguments in the multiplicative shell
 \[
@@ -1965,7 +1880,7 @@ at $\ell(r_0+1)$.  No later block can cancel it.  This is valid over an
 arbitrary coefficient algebra, including one with zero divisors.
 \end{proof}
 
-\begin{proposition}[General-curve $q$-jet Cartier strictness]
+\begin{proposition}[Open step: General-curve $q$-jet Cartier strictness]
 \label{prop:q-jet-Cartier}
 There are a fixed exceptional set and a constant $C$ such that, for
 $D\gg1$ and every good auxiliary prime satisfying
@@ -1994,7 +1909,8 @@ Consequently
 \end{equation}
 \end{proposition}
 
-\begin{proof}
+\par\medskip\noindent\textit{Attempted proof.}
+
 Insert \eqref{eq:q-Dwork-all} into the genuine torsor decomposition.  By
 \cref{thm:finite-map-zero}, $n=O(D)$; for $\ell>D+C$ and $D\gg1$ one has
 $n+C<\ell^2$.  Terms of raw $z$-degree at least $\ell$ therefore lie beyond
@@ -2009,13 +1925,14 @@ $q\mapsto q^\ell$, its associated-graded symbol is simply
 \[
  \Pi_b(q)=\Gamma_b(q,q^\ell);
 \]
-there are no Taylor correction terms.  At the actual pole grade $a$, the
+there are no Taylor correction terms. To apply the block lemma one still needs the following unproved transfer to the global coefficient space. At the actual pole grade $a$, the
 $q^n$-coefficient is the nonzero reduction of $\ell^ac_n$, and every lower
 coefficient vanishes.  Thus $\ord_q\Gamma_a(q,q^\ell)=n$.  The raw rows have
 zero constant term, so \cref{lem:q-block} gives
 \eqref{eq:q-window}.  The positive integer $n-j=\ell r$ lies in the stated
 interval, and $a\le s_*$ gives \eqref{eq:q-local-height}.
-\end{proof}
+\par\noindent\textbf{Status.} The scalar order transfer above remains open.
+
 
 For $d,m\ge1$ and $1<\xi<dm$, put
 \begin{equation}\label{eq:Gdm}
@@ -2505,7 +2422,7 @@ the finite-height and capacitary calculations refer to the same rank-one
 quotients.  This proves the compatibility assertion.
 \end{proof}
 
-\begin{theorem}[Normalization-robust general-curve slopes]
+\begin{theorem}[Conditional: Normalization-robust general-curve slopes]
 \label{thm:curve-holonomy}
 For every fixed prime $p$ there are constants
 \[
@@ -2572,7 +2489,7 @@ mixed adelic metric on $X_p$.  Only the associated capacitary tangent line is
 realized as a Bost--Charles normal line; no whole-divisor direct-image map is
 part of the statement.
 
-\begin{theorem}[Exact mixed capacitary normalization and target-normal cancellation]
+\begin{theorem}[Conditional: Exact mixed capacitary normalization and target-normal cancellation]
 \label{thm:curve-Bost-exact}
 Fix a prime $p$ and the continuation datum
 $\boldsymbol\alpha=\boldsymbol\Omega_p^\circ$ of
@@ -2679,8 +2596,7 @@ assembly \eqref{eq:exact-curve-slopes}.
 
 \begin{remark}[Exact versus robust normalization]
 The exact theorem strengthens but does not replace
-\cref{thm:curve-holonomy}.  The normalization-robust theorem still gives an
-independent qualitative proof that $R_p(X)=O_p((\log X)^2)$.  The explicit
+\cref{thm:curve-holonomy}.  Subject to the same open scalar window, the robust approach predicts that $R_p(X)=O_p((\log X)^2)$.  The explicit
 leading coefficient in \cref{thm:density-all-primes}, however, uses the exact
 modular capacity pair proved below.  The exact theorem removes the coarse
 source and boundary constants $A_p$ and $B_p'$ and replaces their contribution
@@ -2962,7 +2878,7 @@ extends to every prime level.
 \section{All-prime density one}
 \label{sec:allprime-density}
 
-\begin{proof}[Proof of \cref{thm:density-all-primes}]
+\begin{proof}[Conditional derivation of \cref{thm:density-all-primes}]
 Fix $\beta>1$.  Let $\mathcal S_j$ be the rational odd arguments in the shell
 \[
  A=\beta^j\le s<\beta A,
@@ -3162,7 +3078,7 @@ Equations \eqref{eq:finite-cert-tau-upper} and
 \eqref{eq:finite-cert-condition}.
 \end{proof}
 
-\begin{proof}[Proof of \cref{thm:positive-genus-counts}]
+\begin{proof}[Conditional derivation of \cref{thm:positive-genus-counts}]
 Apply \cref{prop:finite-packet-certificate} with $S=2401$, $\bar d=2g_p$, and the values
 shown below.  The certificate checks every admissible odd largest argument
 $x$, using outward-rounded integer fixed-point intervals at scale $10^{45}$.
@@ -3208,27 +3124,27 @@ certificate files are listed in \cref{sec:certificate-files}.
 \begingroup\small
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.20\textwidth}>{\raggedright\arraybackslash}p{0.33\textwidth}>{\raggedright\arraybackslash}p{0.39\textwidth}@{}}
 \toprule
-Gate&Input&Use and final audit conclusion\\
+Gate&Input&Proposed use and limitations\\
 \midrule
 Single blocks&Calegari; BGG/Bol; internal \cref{sec:blocks}&Constructs each algebraic extension and exact raw rows for general $p$.\\
 Joint rank and descent&Internal \cref{thm:joint-rank,lem:allprime-descent}&Even symmetric powers descend away from the fixed elliptic divisor; the multiplicity-free direct sum has full monodromy rank.\\
 Genus-zero zero estimate&CDT Theorem~3.2.13; \cref{cor:joint-zero}&Applies on $\mathbf P^1$ and retains the sharp normalized interval $m+o(1)$.\\
 General-curve zero estimate&CDT Theorem~3.2.8; \cref{thm:finite-map-zero}&Restriction of scalars gives a derivative-stable rank-$d_pm$ system; $d_p$ enlarges only the pivot range, not the genuine source rank.\\
 Hasse saving&Katz; \cref{prop:single-action,thm:block-Hasse}&Used only for the sharp genus-zero theorems; not load-bearing for arbitrary-$p$ density one.\\
-Genus-zero Cartier&Exact Dwork; \cref{lem:no-backflow,prop:multi-Cartier}&Common Hauptmodul Frobenius and full-product digitization give the CDT degree-$D$ window.\\
-General-curve Cartier&Exact $q$-Dwork; \cref{lem:q-jet-injective,lem:q-block,prop:q-jet-Cartier}&Global divisor control makes the short $q$-jet injective; exact $q\mapsto q^\ell$ removes all Taylor correction terms.\\
+Genus-zero Cartier&Exact Dwork; \cref{lem:no-backflow,prop:multi-Cartier}&\textbf{Open.} The free coefficient bound has no proved scalar transfer.\\
+General-curve Cartier&Exact $q$-Dwork; \cref{lem:q-jet-injective,lem:q-block,prop:q-jet-Cartier}&\textbf{Open.} Short jets before contraction do not control the scalar order.\\
 Fitting polygon&Internal \cref{prop:Fitting,prop:capped-window}&Counts $\ell$-adic thickness $s-b+1$; used for strengthening, not for the certified finite counts.\\
 Genus-zero Bost bridge&Bost, Bost--Charles, CDT; \cref{lem:fixed-bundle}&The $\mathbf P^1$ fixed-bundle comparison changes only $o(D^2)$.\\
 General-curve fixed-twist bound&Finite generation; Bost--Chambert-Loir Theorem~6.1, (6.7)--(6.8); \cref{lem:robust-fixed-twist}&A fixed packet is a quotient of finitely many fixed scalar twists.  Relative Serre vanishing identifies the quotient lattices with the good-prime coefficient lattices.  Packet dependence is $O(\log D)$ per pivot, while the coefficient of $D$ depends only on $p$.\\
 Scalar capacitary jets&Bost--Chambert-Loir Proposition~5.15; Cauchy; \cref{lem:robust-cap-jet}&Contraction is performed first, leaving a scalar section.  The arbitrary reference tangent norm cancels formally and gives the term $-n\Lambda_p^\circ$.\\
-Hybrid compatibility&Raw depth; intrinsic Cartier; \cref{prop:curve-hybrid-compatibility}&Shrinking the finite source lattice improves analytic operator norms.  Small-prime residuals require proper prime powers; coherent models eliminate any hidden packet-dependent $D^2$ term at fixed bad primes.  Large primes give the stated window integral.\\
+Hybrid compatibility&Raw depth; intrinsic Cartier; \cref{prop:curve-hybrid-compatibility}&Shrinking the finite source lattice improves analytic operator norms.  Small-prime residuals require proper prime powers; coherent models eliminate any hidden packet-dependent $D^2$ term at fixed bad primes.  The large-prime window integral remains conditional.\\
 $p=13$ continuation&Maier; Deuring; Buzzard; \cref{lem:p13-annulus}&Identifies $W_0(13)=\{|f_{13}|_{13}<13\}$ and permits explicit finite estimates.\\
 All-prime positive width&Buzzard; Bost--Chambert-Loir Proposition~5.1, the proof of Proposition~5.6, Example~5.11, and Proposition~5.15; \cref{lem:strict-cap-collar,prop:positive-width}&The capacitary vertical coefficient on the component met by the cusp is strictly positive, so adjunction makes the local tangent norm strictly smaller than the integral-disc norm; a complex $q$-disc consumes arbitrarily little of that gain.\\
 Exact mixed capacitary normalization&Bost--Chambert-Loir Propositions~5.1, 5.6, and~5.17, and Corollary~5.20; Bost--Charles Lemma~7.2.7, Proposition~7.2.10, and the meromorphicity criterion of \S7.3; Chen--Moriwaki Corollary~4.5.2; \cref{thm:curve-Bost-exact,app:exact-normalization}&The finite capacitary $\Q$-model and Archimedean direct-image Green functions define one nef and big mixed divisor.  Denominator clearing realizes the capacitary tangent line as a pseudoconcave normal line, but neither a whole-divisor direct image nor a meromorphic map is inferred from that normal-line isometry.  The exact source formula uses the Chen--Moriwaki determinant theorem; Bost--Charles Theorem~8.2.5 is a theta formula and is not used as a determinant formula.  A nested lemniscate gives the uniform finite-order estimate and the exact target-normal $\Theta$-cancellation.\\
 Exact modular capacity pair&Buzzard Proposition~4.1; Coleman--McMurdy; Eichler--Deuring mass formula; Bost--Chambert-Loir Propositions~5.1 and~5.6; \cref{lem:maximal-capacity-exhaustion,thm:allprime-capacity-pair}&After an unramified splitting extension, the supersingular annuli for $p\ge5$ are parallel resistors of widths $\#\operatorname{Aut}(E)/2$.  Rational skeleton cuts give inner wide-opens whose effective resistances converge to $12/(p-1)$; Proposition~5.6 is used only to realize each cut-domain as a rational lemniscate.  The wild primes $2,3$ use their explicit Hauptmodul discs.  The Archimedean collision sum is intrinsic to the $\Gamma_0(p)$ quotient and is genus-independent.\\
 Quantitative genus-zero density&Internal \cref{sec:density}&Uses exact modular width and collision formula, yielding the coefficient $e(p-1)/(12\log p)$.\\
-All-prime density&Internal \cref{thm:allprime-capacity-pair,sec:allprime-density}&Uses the exact capacity pair with $Y=1/m$ and multiplicative shells, yielding the explicit coefficient $e d_p(p-1)/(12\log p)$.  The robust theorem remains an independent qualitative proof.\\
-Numerics&Independent fixed-point certificates; \cref{prop:p13-finite,prop:finite-packet-certificate}&The genus-zero counts retain their original certificates.  The new positive-genus table uses the certified upper bound $\bar d=2g_p$, checks every possible largest packet argument with outward-rounded integer fixed-point arithmetic, and uses no binary floating point.\\
+All-prime density&Internal \cref{thm:allprime-capacity-pair,sec:allprime-density}&Uses the exact capacity pair with $Y=1/m$ and multiplicative shells, yielding the explicit coefficient $e d_p(p-1)/(12\log p)$.  The qualitative route needs the same missing window.\\
+Numerics&Independent fixed-point certificates; \cref{prop:p13-finite,prop:finite-packet-certificate}&The genus-zero margins were independently recomputed.  The new positive-genus table uses the certified upper bound $\bar d=2g_p$, checks every possible largest packet argument with outward-rounded integer fixed-point arithmetic, and uses no binary floating point.\\
 \bottomrule
 \end{longtable}
 \endgroup
@@ -3267,8 +3183,7 @@ the exact modular capacity and collision formulas are valid at every prime.
 \end{warning}
 
 \begin{warning}[Exact-normalization scope]
-The normalization-robust theorem still supplies an independent qualitative
-proof of density one, but the explicit leading coefficient in
+Both routes require scalar strictness. The explicit leading coefficient in
 \cref{thm:density-all-primes} uses the exact mixed normalization and the
 capacity exhaustion of \cref{thm:allprime-capacity-pair}.  The exact result
 \cref{thm:curve-Bost-exact} realizes the metrized tangent line, not the entire
